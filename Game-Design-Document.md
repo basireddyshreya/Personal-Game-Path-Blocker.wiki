@@ -72,12 +72,12 @@ _finishing a playable build_
 * Finish implementing finish implementing the timer and the moves aspect, start monster ability to hit a wall 3 times and break it
 
 #### Week 4
-* Finish monster ability
+* Finish monster ability of breaking/moving walls, work on main menu, work on pause screen, IF TIME ALLOWS work on villagers
 
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
+* finish main menu and pause screen, IF STARTED finish villagers, work through game (user test) & fix any bugs/potential problems
 
 #### Week 6
 _submitting to the App Store_
