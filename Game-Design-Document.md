@@ -62,31 +62,31 @@ The user would tap on walls to move them.
 
 #### Week 1
 _planing your game_
-* Confirm final design of game (modes, how it looks, how it should work fully)
-* began with coding and building the MVP
-* look/choose through assets for the graphics
+* Confirm final design of game (modes, how it looks, how it should work fully) [1/2 days]
+* began with coding and building the MVP [2 days]
+* finishing choosing assets for the graphics [2 days max]
 
 #### Week 2
 _finishing a playable build_
-* Finish building the MVP of the game with only the monsters going through the maze and the user able to block
-* start random generation for the maze each time user chooses to play & monsters
+* Finish building the MVP of the game with only the monsters going through the maze and the user able to block [4/5 days]
+* (IF POSSIBLE) start random generation for the maze each time user chooses to play & monsters [1 day]
 
 #### Week 3
-* Finish implementing finish implementing the timer and the moves limit
-* finish random generation for maze/monsters
-* start monster ability to hit a wall 3 times and break it
+* Finish implementing finish implementing the timer and the moves limit [2 days max]
+* finish random generation for maze/monsters [2/3 days max]
+* (IF POSSIBLE) start monster ability to hit a wall 3 times and break it [1 day]
 
 #### Week 4
-* Finish monster ability of breaking/moving walls
-* work on main menu & pause screen
-* (IF TIME ALLOWS) work on villagers
+* Finish monster ability of breaking/moving walls [3 days]
+* work on main menu & pause screen [1 day]
+* (IF TIME ALLOWS) work on villagers (their random generation, their abilities)
 
 
 #### Week 5
 _starting the polish_
-* Finish main menu & pause screen
+* Finish main menu & pause screen [<1 day]
 * (IF STARTED) finish villagers + create "check my village screen" with villagers
-* work through game (user tests) & fix any bugs/potential problems (finish final fixes)
+* work through game (user tests) & fix any bugs/potential problems (finish final fixes) [5 days]
 
 #### Week 6
 _submitting to the App Store_
