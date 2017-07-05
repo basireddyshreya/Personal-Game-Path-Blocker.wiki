@@ -50,6 +50,8 @@ The user would tap on walls to move them.
 #### Classes/SKS
 * Classes
   * [list classes needed and some basic information about required implementation]
+  * "monster" class = made for creating monsters, their random generation, and their ability
+  * maze class = made for creating the actual maze, the random generation of a new maze each time new game is played, creating walls and their ability to move, creating the limit where the user cant directly block entrance/exit 
 * SKS
   * [list SKS files you will need to create]
 
@@ -59,6 +61,10 @@ The user would tap on walls to move them.
 
 ### MVP Milestones
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+* finishing playable maze with monsters
+* creating time limit, move limit
+* creating random generation of mazes/monsters
+* finish monster's ability
 
 #### Week 1
 _planing your game_
