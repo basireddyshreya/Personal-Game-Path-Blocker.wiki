@@ -62,19 +62,17 @@ The user would tap on walls to move them.
 
 #### Week 1
 _planing your game_
-Finish final design of levels/modes, began with coding and building the MVP, look/choose through assets for the graphics
+* Finish final design of levels/modes, began with coding and building the MVP, look/choose through assets for the graphics
 
 #### Week 2
 _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
-Finish building the MVP of the game with only the monsters going through the maze and the timer.
+* Finish building the MVP of the game with only the monsters going through the maze and the user able to block 
 
 #### Week 3
-* [goals for the week]
-Finish implementing the moves aspect of the game, creating the tutorial,
+* Finish implementing finish implementing the timer and the moves aspect, start monster ability to hit a wall 3 times and break it
 
 #### Week 4
-* [goals for the week, should be finishing all core gameplay]
+* Finish monster ability
 
 
 #### Week 5
