@@ -42,10 +42,10 @@ I'm not opposed to the idea of making levels; I just think it's difficult to thi
 ### Technical
 
 #### Scenes
-* [list the different scenes/screens used in the game]
+Main menu, actual game screen, pause screen, "check on your village" screen (which would only exist if I had villagers), tutorial screen (either a tutorial game or a list of rules?)
 
 #### Controls/Input
-[describe the control scheme used in the game]
+The user would tap on walls to move them.
 
 #### Classes/SKS
 * Classes
