@@ -53,7 +53,7 @@ The user would tap on walls to move them.
   * "monster" class = made for creating monsters, their random generation, and their ability
   * maze class = made for creating the actual maze, the random generation of a new maze each time new game is played, creating walls and their ability to move, creating the limit where the user cant directly block entrance/exit 
 * SKS
-  * [list SKS files you will need to create]
+  * actual maze, monsters, movable walls
 
 [Back to top ^](#)
 
