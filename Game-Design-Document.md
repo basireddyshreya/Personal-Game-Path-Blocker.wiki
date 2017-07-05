@@ -20,13 +20,20 @@
 ### Game Design
 
 #### Objective
-[explain the goal of the game]
+The goal of the game is for the user to move/switch maze walls within a maze in order to prevent monsters (that enter the maze) from leaving. The user can either block the monsters or simply distract them before time is up.
+* moving/switching the walls means simply choosing a wall and it will move either horizontally or vertically (depending on the direction it's facing) and it will simply move as many spaces as is available. So no new walls are being added.
 
 #### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
+As a starting point, the player will choose "play" from the main menu, the game will begin with a timer counting down, and the user will switch the walls until EITHER time is up, and no monsters have escaped; OR a monster escapes before time us up, and the player loses. The player will have a certain number of moves (currently undecided on how many moves/how the number is decided) that they can use to switch the walls.
+This would be a single player game; not social.
+Currently, I am undecided on what specific additions I will add, but a few ideas are more difficult monsters (faster, have powers), villagers in the maze that the player needs to protect, powerups in the maze that can help monsters or the player, or maybe even making a bigger maze. (/+ TOWN MEMBER)
+There is also one main rule to the game = the user cannot directly block the entrances or exit(s).
 
 #### Level Design
-[describe what a typical level or puzzle would look like]
+I did not originally plan on making this a level based game since each maze would be randomly generated along with the number/type of monsters, and (from what I think) if the player solves one maze, it wouldn't mean that each other maze (of a similar difficulty/type) would be 100% solvable.
+However one thing that I wanted to implement would be different "modes" in which different things like the powerups, villagers, reducing the move limit, and the new monster types would be introduced. Currently, I'm unsure of how that will be done, but it's an idea.
+I'm not opposed to the idea of making levels; I just think it's difficult to think of so many levels in a short time and design them all.
+
 
 [Back to top ^](#)
 
