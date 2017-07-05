@@ -62,25 +62,33 @@ The user would tap on walls to move them.
 
 #### Week 1
 _planing your game_
-* Finish final design of levels/modes, began with coding and building the MVP, look/choose through assets for the graphics
+* Confirm final design of game (modes, how it looks, how it should work fully)
+* began with coding and building the MVP
+* look/choose through assets for the graphics
 
 #### Week 2
 _finishing a playable build_
-* Finish building the MVP of the game with only the monsters going through the maze and the user able to block 
+* Finish building the MVP of the game with only the monsters going through the maze and the user able to block
+* start random generation for the maze each time user chooses to play & monsters
 
 #### Week 3
-* Finish implementing finish implementing the timer and the moves aspect, start monster ability to hit a wall 3 times and break it
+* Finish implementing finish implementing the timer and the moves limit
+* finish random generation for maze/monsters
+* start monster ability to hit a wall 3 times and break it
 
 #### Week 4
-* Finish monster ability of breaking/moving walls, work on main menu, work on pause screen, IF TIME ALLOWS work on villagers
+* Finish monster ability of breaking/moving walls
+* work on main menu & pause screen
+* (IF TIME ALLOWS) work on villagers
 
 
 #### Week 5
 _starting the polish_
-* finish main menu and pause screen, IF STARTED finish villagers, work through game (user test) & fix any bugs/potential problems
+* Finish main menu & pause screen
+* (IF STARTED) finish villagers + create "check my village screen" with villagers
+* work through game (user tests) & fix any bugs/potential problems (finish final fixes)
 
 #### Week 6
 _submitting to the App Store_
-* Finish any final fixes and test everything to make sure it works
-
+* prepare to submit to app store, polish pitch, app store submission
 [Back to top ^](#)
