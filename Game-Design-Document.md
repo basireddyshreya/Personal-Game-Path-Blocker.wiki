@@ -26,7 +26,7 @@ The goal of the game is for the user to move/switch maze walls within a maze in 
 #### Gameplay Mechanics
 * As a starting point, the player will choose "play" from the main menu, the game will begin with a timer counting down, and the user will switch the walls until EITHER time is up, and no monsters have escaped; OR a monster escapes before time us up, and the player loses. The player will have a certain number of moves (currently undecided on how many moves/how the number is decided) that they can use to switch the walls. An addition I want to definitely have is the fact that when monsters "hit" a wall 3 times, they will either break (it disappears) or move it
 * This would be a single player game; not social.
-* Currently, I am undecided on what specific additions I will add, but a few ideas are more difficult monsters (faster, have powers), villagers in the maze that the player needs to protect, powerups in the maze that can help monsters or the player, or maybe even making a bigger maze. (/+ TOWN MEMBER)
+* Currently, I am undecided on what specific additions I will add, but a few ideas are more difficult monsters (faster, have powers), villagers in the maze that the player needs to protect, powerups in the maze that can help monsters or the player, or maybe even making a bigger maze. (unlikely any of these are going to happen)
 * There is also one main rule to the game = the user cannot directly block the entrances or exit(s).
 
 #### Level Design
