@@ -69,12 +69,12 @@ The user would tap on walls to move them.
 #### Week 1
 _planing your game_
 * Confirm final design of game (modes, how it looks, how it should work fully) [1/2 days]
-* began with coding and building the MVP [2 days]
-* finishing choosing assets for the graphics [2 days max]
+* finishing choosing assets for the graphics, options for mazes [2 days max]
+* create mazes => start with creating a basic maze, once finished create the other set [2 days]
 
 #### Week 2
 _finishing a playable build_
-* Finish building the MVP of the game with only the monsters going through the maze and the user able to block [4/5 days]
+* Finish building the MVP of the game with only the monsters going through the maze and the user able to block [5 days]
 * (IF POSSIBLE) start random generation for the maze each time user chooses to play & monsters [1 day]
 
 #### Week 3
