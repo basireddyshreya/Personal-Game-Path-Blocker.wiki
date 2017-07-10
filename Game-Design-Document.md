@@ -70,13 +70,15 @@ The user would tap on walls to move them.
 _planing your game_
 * Confirm final design of game (modes, how it looks, how it should work fully) [1/2 days]
 * finishing choosing assets for the graphics, options for mazes [2 days max]
-* create mazes => start with creating a basic maze, once finished create the other set [2 days]
+* start creating mazes => start with creating a basic maze, once finished create the other set [2 days]
 
 #### Week 2
 _finishing a playable build_
-* Finish building the MVP of the game with only the monsters going through the maze and the user able to block [5 days]
-* (IF POSSIBLE) start random generation for the maze each time user chooses to play & monsters [1 day]
+* continue building the MVP of the game with only the monsters going through the maze and the user able to block [5 days]
+  * finish creating mazes (2 days)
+  * start creation of monsters => create image for monsters (dots) [1 day]; start coding their basic abilities: to move & turn, [1 day to start with basics] to be able to hit a wall and be blocked [1 day for basics], begin work on more detailed AI for monsters ability to go through maze [2 days]
 
+UPDATE BELOW!!!!!!!!
 #### Week 3
 * Finish implementing finish implementing the timer and the moves limit [2 days max]
 * finish random generation for maze/monsters [2/3 days max]
