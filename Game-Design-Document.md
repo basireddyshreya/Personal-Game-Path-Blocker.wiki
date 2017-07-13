@@ -63,37 +63,37 @@ The user would tap on walls to move them.
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 * finishing playable maze with monsters
 * creating time limit, move limit
-* creating random generation of mazes/monsters
+* creating random generation of monsters
 * finish monster's ability
 
 #### Week 1
 _planing your game_
 * Confirm final design of game (modes, how it looks, how it should work fully) [1/2 days]
 * finishing choosing assets for the graphics, options for mazes [2 days max]
-* start creating mazes => start with creating a basic maze, once finished create the other set [2 days]
+* start creating mazes
+  * start with creating a basic maze (using grid array, nil values to turn walls on/off), create other sets of mazes w/out any abilities yet[2 days]
 
 #### Week 2
 _finishing a playable build_
 * continue building the MVP of the game with only the monsters going through the maze and the user able to block [5 days]
-  * finish creating mazes (2 days)
-  * start creation of monsters => create image for monsters (dots) [1 day]; start coding their basic abilities: to move & turn, [1 day to start with basics] to be able to hit a wall and be blocked [1 day for basics], begin work on more detailed AI for monsters ability to go through maze [2 days]
+  * finish creating no ability mazes (1 day)
+  * start and finish the "moving of walls" (3 days)
+  * start creation of monsters => create image for monsters (dots) [<1 day]; start coding their basic abilities: to move & turn, [2 days to start with basics] to be able to hit a wall and be blocked [1 day for basics]
 
-UPDATE BELOW!!!!!!!!
 #### Week 3
-* Finish implementing finish implementing the timer and the moves limit [2 days max]
-* finish random generation for maze/monsters [2/3 days max]
-* (IF POSSIBLE) start monster ability to hit a wall 3 times and break it [1 day]
+* Finish remaining work for monster basics [< 1 day]
+* Start monsters AI of pathfinding (5 days)
+* clean any starting monster/maze basics bugs
 
 #### Week 4
-* Finish monster ability of breaking/moving walls [3 days]
-* work on main menu & pause screen [1 day]
-* (IF TIME ALLOWS) work on villagers (their random generation, their abilities)
+* start random generation for maze + monster spawn rate [1 more day to finish)
+* begin + finish monster ability [4 days]
+* work on main menu & pause screen [<1 day]
 
 
 #### Week 5
 _starting the polish_
-* Finish main menu & pause screen [<1 day]
-* (IF STARTED) finish villagers + create "check my village screen" with villagers
+* Finish main menu & pause screen [1 day]
 * work through game (user tests) & fix any bugs/potential problems (finish final fixes) [5 days]
 
 #### Week 6
