@@ -75,25 +75,26 @@ _planing your game_
 
 #### Week 2
 _finishing a playable build_
+* maze basics
+
+#### Week 3
 * continue building the MVP of the game with only the monsters going through the maze and the user able to block [5 days]
   * finish creating no ability mazes (1 day)
   * start and finish the "moving of walls" (3 days)
   * start creation of monsters => create image for monsters (dots) [<1 day]; start coding their basic abilities: to move & turn, [2 days to start with basics] to be able to hit a wall and be blocked [1 day for basics]
 
-#### Week 3
+
+#### Week 4
 * Finish remaining work for monster basics [< 1 day]
 * Start monsters AI of pathfinding (5 days)
 * clean any starting monster/maze basics bugs
-
-#### Week 4
 * start random generation for maze + monster spawn rate [1 more day to finish)
-* begin + finish monster ability [4 days]
-* work on main menu & pause screen [<1 day]
 
 
 #### Week 5
 _starting the polish_
-* Finish main menu & pause screen [1 day]
+* begin + finish monster ability [4 days]
+* main menu & pause screen [1 day]
 * work through game (user tests) & fix any bugs/potential problems (finish final fixes) [5 days]
 
 #### Week 6
