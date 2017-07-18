@@ -81,7 +81,7 @@ ANYTHING ABOVE THIS IS BASICALLY A LIE DO NOT LISTEN
 
 #### Week 3
 * continue building the MVP of the game with only the monsters going through the maze and the user able to block [5 days]
-**  * finish creating generating no ability mazes (1 day)**
+  * DONE finish creating generating no ability mazes (1 day)
   * connect code to graphics --> creating a visible maze with color sprite, touchable walls (1.5 days)
   * start and HOPEFULLY finish the "moving of walls" (2.5 days)
   * start creation of monsters => create image for monsters (dots) + connect them to code v basic [<1 day]
