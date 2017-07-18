@@ -77,18 +77,23 @@ _planing your game_
 _finishing a playable build_
 * maze basics
 
+ANYTHING ABOVE THIS IS BASICALLY A LIE DO NOT LISTEN
+
 #### Week 3
 * continue building the MVP of the game with only the monsters going through the maze and the user able to block [5 days]
-  * finish creating no ability mazes (1 day)
-  * start and finish the "moving of walls" (3 days)
-  * start creation of monsters => create image for monsters (dots) [<1 day]; start coding their basic abilities: to move & turn, [2 days to start with basics] to be able to hit a wall and be blocked [1 day for basics]
+**  * finish creating generating no ability mazes (1 day)**
+  * connect code to graphics --> creating a visible maze with color sprite, touchable walls (1.5 days)
+  * start and HOPEFULLY finish the "moving of walls" (2.5 days)
+  * start creation of monsters => create image for monsters (dots) + connect them to code v basic [<1 day]
 
 
 #### Week 4
-* Finish remaining work for monster basics [< 1 day]
-* Start monsters AI of pathfinding (5 days)
+* Finish remaining work for monster basics = basic abilities to move & turn [2 days to start with basics] + to be able to hit a wall and be blocked [1 day for basics]
 * clean any starting monster/maze basics bugs
-* start random generation for maze + monster spawn rate [1 more day to finish)
+* Start monsters AI of pathfinding (3 days)
+
+UPDATE BELOW
+* start random generation for + monster spawn rate [1 more day to finish)
 
 
 #### Week 5
